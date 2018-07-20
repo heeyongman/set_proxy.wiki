@@ -11,12 +11,12 @@
 
 # 下载和安装Chrome浏览器
 ## 下载
-* Chrome官网下载地址：https://www.google.cn/intl/zh-CN/chrome/browser/desktop/index.html
+* Chrome官网下载地址：[https://www.google.cn/intl/zh-CN/chrome/browser/desktop/index.html](https://www.google.cn/intl/zh-CN/chrome/browser/desktop/index.html)
 
 * 虽然是CN网站，但是挂了"google"这个敏感词，所以会经常抽风。那么下面就多提供几个下载地址。
 
-  * chrome离线包：https://api.shuax.com/tools/getchrome
-  * 蓝点网：https://dl.lancdn.com/landian/software/chrome/m/index/Win64.html
+  * chrome离线包：[https://api.shuax.com/tools/getchrome](https://api.shuax.com/tools/getchrome)
+  * 蓝点网：[https://dl.lancdn.com/landian/software/chrome/m/index/Win64.html](https://dl.lancdn.com/landian/software/chrome/m/index/Win64.html)
 * 上面几个网站搜索或者点击chrome浏览器下载，建议用“Stable（稳定版）”
 
 ## 安装
@@ -25,7 +25,7 @@
 ---
 
 # 获取和运行GetProxy
-* 打开https://github.com/heeyongman/set_proxy 点击Download ZIP下载本工具
+* 打开[https://github.com/heeyongman/set_proxy](https://github.com/heeyongman/set_proxy) 点击Download ZIP下载本工具
 
  ![下载](https://github.com/heeyongman/-/blob/master/set_proxy_source/2.png)
 
