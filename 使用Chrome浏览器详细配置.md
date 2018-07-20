@@ -3,9 +3,9 @@
 
 本文包含以下部分：
 
-1. [下载和安装Chrome浏览器]()
-2. [获取和运行GetProxy](https://github.com/heeyongman/set_proxy/wiki/Home/_edit#%E8%8E%B7%E5%8F%96%E5%92%8C%E8%BF%90%E8%A1%8Cgetproxy)
-3. [设置代理]()
+1. [下载和安装Chrome浏览器](https://github.com/heeyongman/set_proxy/wiki/使用Chrome浏览器详细配置#下载和安装chrome浏览器)
+2. [获取和运行GetProxy](https://github.com/heeyongman/set_proxy/wiki/使用Chrome浏览器详细配置#获取和运行GetProxy)
+3. [设置代理](https://github.com/heeyongman/set_proxy/wiki/使用Chrome浏览器详细配置#设置代理)
 
 ---
 
@@ -21,6 +21,9 @@
 
 ## 安装
 * 略
+
+---
+
 # 获取和运行GetProxy
 * 打开https://github.com/heeyongman/set_proxy 点击Download ZIP下载本工具
 
